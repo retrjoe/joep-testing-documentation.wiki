@@ -2,6 +2,8 @@
 Testing out the initial page for GitHub.
 
 Wow this is neat, I think!
+<details>
+<summary>Lists of my FAVORITE food!</summary>
 
 | Rank | THING-TO-RANK |
 |-----:|---------------|
